@@ -33,7 +33,7 @@ Código: `src/modulo3_relacionamentos/` (`herbario/`, `visibilidade/`, `exercici
 
 #### Módulo 4: Herança, Comportamento e Polimorfismo (Concluído — Aulas 16, 18–22)
 
-Código: `src/modulo4_heranca_polimorfismo/` (`heranca/`, `estatico/` e `app/`; o Guia 9 cobre a Aula 16: `extends`, `super(...)`, ordem de construção, o que se herda, hierarquia e `Object`; diagrama em `docs/uml/modulo4_heranca`)
+Código: `src/modulo4_heranca_polimorfismo/` (`heranca/`, `estatico/` e `app/`; o Guia 9 cobre a Aula 16: `extends`, `super(...)`, ordem de construção, o que se herda, hierarquia e `Object`; diagrama em `docs/uml/modulo4_heranca`; o Guia 10 cobre as Aulas 18 a 20, em `polimorfismo/`: sobrescrita e `@Override`, tipo estático × dinâmico, despacho dinâmico, `upcast`/`downcast` e `instanceof`; diagrama em `docs/uml/modulo4_polimorfismo`)
 
 * Hierarquia genérica versus especializada (relação "É-UM") utilizando `ContaBancaria` e `ContaEspecial`.
 * O modificador `static`: Diferenciação entre o contexto da Classe e o contexto da Instância.

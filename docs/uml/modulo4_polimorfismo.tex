@@ -1,0 +1,28 @@
+\documentclass[border=6pt]{standalone}
+\usepackage{fontspec}
+\usepackage[utf8]{inputenc}
+\usepackage{tikz}
+\usetikzlibrary{shapes.multipart,arrows.meta,calc}
+\begin{document}
+\begin{tikzpicture}[
+  font=\sffamily\footnotesize,
+  classe/.style={draw, thick, rectangle split, rectangle split parts=3,
+    align=left, inner xsep=5pt, inner ysep=3pt, fill=white},
+  geral/.style={-{Triangle[open, length=3mm, width=3mm]}, thick}
+]
+\node[classe, text width=5.4cm] (cb) at (0,0) {%
+  {\centering \textbf{ContaBancaria}\par}
+  \nodepart{two}- saldo : float\\- titular : String\\- numero : int
+  \nodepart{three}+ sacar(valor : float) : boolean\\+ depositar(valor : float) : void\\\# debitar(valor : float) : void\\+ getSaldo() : float\\+ getTitular() : String\\+ getNumero() : int\\+ toString() : String};
+\node[classe, text width=5.4cm] (ce) at (-4.4,-6.2) {%
+  {\centering \textbf{ContaEspecial}\par}
+  \nodepart{two}- limiteCredito : float
+  \nodepart{three}+ sacar(valor : float) : boolean\\+ getLimiteCredito() : float\\+ toString() : String};
+\node[classe, text width=5.4cm] (cp) at (4.4,-6.2) {%
+  {\centering \textbf{ContaPoupanca}\par}
+  \nodepart{two}\textit{(sem atributos novos)}
+  \nodepart{three}+ sacar(valor : float) : boolean\\+ render(taxa : float) : void\\+ toString() : String};
+\draw[geral] (ce.north) -- ++(0,1.0) -| ($(cb.south)+(-1.0,0)$);
+\draw[geral] (cp.north) -- ++(0,1.0) -| ($(cb.south)+(1.0,0)$);
+\end{tikzpicture}
+\end{document}

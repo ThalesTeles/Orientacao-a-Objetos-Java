@@ -53,7 +53,8 @@ src/
     │   ├── objeto/           Amostra, Exemplar, ExemplarHerbario: Object, toString, equals e super.toString() (Guia 9)
     │   ├── exercicios/       Servidor, Professor, Alfa/Beta/Gama, ContaPoupanca, Semente/Fruto/Laranja, Sensor, Epifita... (Guia 9)
     │   └── erros/            exemplos que não compilam de propósito (fora da compilação)
-    ├── app/                  AppHerancaContas, AppCampos, AppHierarquia, AppConstrucao, AppObject, AppResolvidos9, AppFixacao9, AppExtras9, AppAlternativas (Guia 9)
+    ├── polimorfismo/         conta/ (ContaBancaria, ContaEspecial, ContaPoupanca, ContaDistraida), despacho/ (Organismo, Planta, Cactacea, Impressora, Chamadas, Cadeia), exercicios/, erros/ (Guia 10)
+    ├── app/                  AppSobrescrita, AppOverrideSilencioso, AppSuperMetodo, AppContasPolimorficas, AppDespacho, AppConversoes, AppResolvidos10, AppFixacao10, AppExtras10 (Guia 10); AppHerancaContas, AppCampos, AppHierarquia, AppConstrucao, AppObject, AppResolvidos9, AppFixacao9, AppExtras9, AppAlternativas (Guia 9)
     └── estatico/             ContaBancaria e AppStatic: atributos e métodos static
 └── modulo5_abstracao/
     ├── animal/               Animal (abstract) e filhas: método abstrato emitirSom()
