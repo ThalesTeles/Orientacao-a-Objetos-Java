@@ -9,8 +9,4 @@ public class ErroAtribuirConstante {
         final int limite = 10;
         limite = 20;
     }
-
-    static void mudar(final int parametro) {
-        parametro = 0;
-    }
 }
