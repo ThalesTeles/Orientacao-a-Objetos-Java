@@ -1,0 +1,30 @@
+@startuml compras
+' Guia extra de UML: modelo de especificação do exercício de compras (Álvaro)
+class Solicitacao {
+  - status : String
+  - itens : ItemSolicitacao[1..*]
+  + adicionarItem(produto : Produto, quantidade : float) : boolean
+  + comprarItem(posicao : int, preco : float, forma : String, local : String) : void
+  + cancelar() : void
+  - atualizarStatus() : void
+  + getStatus() : String
+}
+class ItemSolicitacao {
+  - produto : Produto
+  - quantidade : float
+  - precoUnitario : float
+  - formaPagamento : String
+  - localCompra : String
+  + registrarCompra(preco : float, forma : String, local : String) : void
+  + foiComprado() : boolean
+  + getSubtotal() : float
+}
+class Produto {
+  - nome : String
+  - descricao : String
+  - medidaVenda : String
+  - valorMedida : float
+}
+Solicitacao "1" *-- "1..*" ItemSolicitacao : contém
+ItemSolicitacao "*" --> "1" Produto : refere-se a
+@enduml
