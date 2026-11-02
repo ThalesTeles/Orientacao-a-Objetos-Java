@@ -11,7 +11,7 @@ Para acompanhamento do progresso, cronograma e diretrizes teóricas, consulte os
 * **[Ementa](/EMENTA.md):** Contém a divisão em módulos, desde os fundamentos da JVM até a construção do projeto final.
 * **Registros de Aulas:** histórico de cada encontro, no portal da PROFiA.
 * **[Cronograma de Aulas](/CRONOGRAMA-AULAS.md):** Datas das próximas aulas, incluindo as reposições.
-* **[Plano de Aula](/PLANO-DE-AULA.md):** Tópico e conteúdo de cada encontro restante.
+* **[Plano de Aula](/PLANO-DE-AULA.md):** Tópico, itens da ementa e conteúdo de cada encontro do semestre.
 
 ## Estrutura do Repositório
 
@@ -21,7 +21,13 @@ O projeto é um diretório Java não gerenciado (sem Maven/Gradle), focado na co
 src/
 ├── modulo1_fundamentos/
 │   ├── sintaxe/              SintaxeBasica: tipos, Scanner, if/switch, laços
-│   └── arrays_e_metodos/     EscopoArraysMetodos: escopo, arrays, métodos, recursão
+│   ├── arrays_e_metodos/     EscopoArraysMetodos: escopo, arrays, métodos, recursão
+│   ├── jvm/, tipos/, operadores/, decisao/, repeticao/, entrada_saida/   exemplos do Guia 1 (sem classes)
+│   ├── arrays/, metodos/                                                 exemplos do Guia 2
+│   ├── referencias/, strings/, empacotamento/                            exemplos do Guia 3
+│   ├── exercicios/           exercícios resolvidos dos guias
+│   ├── app/                  Ficha, Boletim e Lista (programas dos guias)
+│   └── erros/                exemplos que não compilam de propósito
 ├── modulo2_encapsulamento/
 │   └── personagem/           Personagem: construtor, this, private, getters/setters
 ├── modulo3_relacionamentos/
@@ -30,19 +36,24 @@ src/
     ├── heranca/              AppHeranca, AppPolimorfismo
     │   └── conta/            ContaBancaria, ContaEspecial (extends, super, @Override)
     └── estatico/             ContaBancaria e AppStatic: atributos e métodos static
+└── modulo5_abstracao/
+    ├── animal/               Animal (abstract) e filhas: método abstrato emitirSom()
+    ├── conta/                ContaBancaria (abstract, Comparable), ContaCorrente, ContaEspecial, Tributavel (interface)
+    ├── seguro/               SeguroDeVida: implements Tributavel sem herdar de ContaBancaria
+    └── app/                  AppAbstrata, AppInterface, AppEscolha
 ```
 
 Os módulos seguintes entram com as próximas aulas: `modulo6_dados_excecoes_io/` e `modulo7_testes/`.
 
 | Módulo | Pasta | Aulas |
 |--------|-------|-------|
-| 1. Fundamentos da JVM e Memória | `modulo1_fundamentos/` | 2, 5, 13, 15 |
-| 2. Estado e Encapsulamento | `modulo2_encapsulamento/` | 5, 7, 8, 9, 13, 15 |
-| 3. Relacionamentos e Modularidade | `modulo3_relacionamentos/` | 8, 9, 16 |
-| 4. Herança e Polimorfismo | `modulo4_heranca_polimorfismo/` | 18, 20–24 |
-| 5. Contratos e Abstração | `modulo5_abstracao/` | 24–25, 27–28 |
-| 6. Dados, Exceções e Persistência | `modulo6_dados_excecoes_io/` | 30–31, 33–36 |
-| 7. Engenharia e Qualidade | `modulo7_testes/` | 28, 32, 37 |
+| 1. Fundamentos da JVM e Memória | `modulo1_fundamentos/` | 2, 3, 5, 11, 13 |
+| 2. Estado e Encapsulamento | `modulo2_encapsulamento/` | 5, 7, 8, 9, 11, 13 |
+| 3. Relacionamentos e Modularidade | `modulo3_relacionamentos/` | 8, 9, 13, 14 |
+| 4. Herança e Polimorfismo | `modulo4_heranca_polimorfismo/` | 16, 18–22 |
+| 5. Contratos e Abstração | `modulo5_abstracao/` | 22–23, 25–26 |
+| 6. Dados, Exceções e Persistência | `modulo6_dados_excecoes_io/` | 28–29, 31–34 |
+| 7. Engenharia e Qualidade | `modulo7_testes/` | 26, 30, 35 |
 
 ## Objetivo Final
 
@@ -52,5 +63,5 @@ A disciplina culminará na construção de um projeto prático estruturado 100% 
 
 O conteúdo teórico e as decisões de design de software deste curso baseiam-se na ementa acadêmica tradicional de Linguagem de Programação II:
 
-* DEITEL, H. M., *Java – Como Programar*. Prentice Hall do Brasil, 2007.
+* DEITEL, H. M.; DEITEL, P. J. *Java: como programar*. 8. ed. São Paulo: Pearson Prentice Hall, 2010.
 * ECKEL, B., *Thinking in Java*, 4th ed. Prentice Hall, 2006.

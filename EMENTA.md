@@ -1,7 +1,7 @@
 
 ### Ementa - Orientação a Objetos com Java
 
-#### Módulo 1: Fundamentos da JVM e Gerenciamento de Memória (Concluído — Aulas 2, 5, 11, 13)
+#### Módulo 1: Fundamentos da JVM e Gerenciamento de Memória (Concluído — Aulas 2, 3, 5, 11, 13)
 
 Código: `src/modulo1_fundamentos/`
 
@@ -19,7 +19,7 @@ Código: `src/modulo2_encapsulamento/`
 * Uso do ponteiro `this` para autorreferência e resolução de sombreamento (*shadowing*).
 * Encapsulamento: Modificadores `public` e `private`, proteção da integridade dos dados, e implementação de *getters* e *setters*.
 
-#### Módulo 3: Estrutura, Relacionamentos e Modularidade (Concluído — Aulas 8, 9, 14)
+#### Módulo 3: Estrutura, Relacionamentos e Modularidade (Concluído — Aulas 8, 9, 13, 14)
 
 Código: `src/modulo3_relacionamentos/`
 
@@ -36,13 +36,15 @@ Código: `src/modulo4_heranca_polimorfismo/` (`heranca/` e `estatico/`)
 * O modificador `static`: Diferenciação entre o contexto da Classe e o contexto da Instância.
 * Polimorfismo e a prática da Sobrescrita de métodos (anotação `@Override` e a adaptação do método `sacar`).
 * A função `super()` e o reaproveitamento da lógica da superclasse.
+* O modificador `final` e os blocos de inicialização `static` (complemento ao `static`, fora da ementa original; número da conta gerado por contador `static`).
 
 #### Módulo 5: Contratos e Abstração (Em andamento — classes abstratas nas Aulas 22–23; interfaces nas Aulas 25–26)
 
 Código: `src/modulo5_abstracao/`
 
-* Classes Abstratas: Modelagem de restrições de instanciação para conceitos genéricos.
-* Interfaces: Definição de contratos de comportamento (transição do *duck typing* do Python para a rigidez do Java).
+* Classes Abstratas: Modelagem de restrições de instanciação para conceitos genéricos (`ContaBancaria` abstrata) e métodos abstratos como contrato obrigatório para as filhas (`Animal.emitirSom()`).
+* Interfaces: Definição de contratos de comportamento (transição do *duck typing* do Python para a rigidez do Java): `interface` e `implements`, interface como tipo, constantes de interface, implementação de várias interfaces e a diferença entre interface e herança (`Tributavel` implementada por `ContaCorrente` e por `SeguroDeVida`).
+* Classe abstrata × interface: critério de escolha (relação "é-um" com estado compartilhado × capacidade "pode-fazer"), métodos `default` e uma interface do próprio JDK (`Comparable<ContaBancaria>`).
 
 #### Módulo 6: Ecossistema de Dados, Segurança e Persistência (Pendente — Aulas 28–29, 31–34)
 
@@ -75,8 +77,8 @@ O cronograma com as datas está em [Cronograma de Aulas](CRONOGRAMA-AULAS.md) e 
 * TELES, Thales H. S. Notas de Aula da disciplina de Linguagem de Programação II (Prof. Kláudio Medeiros). Universidade Estadual da Paraíba (UEPB).
 
 **Bibliografia Base:**
-* DEITEL, H. M., *Java – Como Programar*. Prentice Hall do Brasil, 2007.
+* DEITEL, H. M.; DEITEL, P. J. *Java: como programar*. 8. ed. São Paulo: Pearson Prentice Hall, 2010.
 * ECKEL, B., *Thinking in Java*, 4th ed. Prentice Hall, 2006.
 
 **Bibliografia Complementar:**
-* HORSTMANN, C., *Big Java*. Bookman, 2004. (Também da ementa da UEPB, destaca-se por ser extremamente didático, com muitos exemplos práticos que conectam a lógica da programação a cenários do mundo real).
+* HORSTMANN, Cay. *Big Java*. 3. ed. Hoboken: John Wiley & Sons, 2008. (Indicado na ementa da UEPB, destaca-se por ser extremamente didático, com muitos exemplos práticos que conectam a lógica da programação a cenários do mundo real).
