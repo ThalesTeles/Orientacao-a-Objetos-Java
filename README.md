@@ -54,8 +54,15 @@ src/
     │   ├── exercicios/       Servidor, Professor, Alfa/Beta/Gama, ContaPoupanca, Semente/Fruto/Laranja, Sensor, Epifita... (Guia 9)
     │   └── erros/            exemplos que não compilam de propósito (fora da compilação)
     ├── polimorfismo/         conta/ (ContaBancaria, ContaEspecial, ContaPoupanca, ContaDistraida), despacho/ (Organismo, Planta, Cactacea, Impressora, Chamadas, Cadeia), exercicios/, erros/ (Guia 10)
-    ├── app/                  AppSobrescrita, AppOverrideSilencioso, AppSuperMetodo, AppContasPolimorficas, AppDespacho, AppConversoes, AppResolvidos10, AppFixacao10, AppExtras10 (Guia 10); AppHerancaContas, AppCampos, AppHierarquia, AppConstrucao, AppObject, AppResolvidos9, AppFixacao9, AppExtras9, AppAlternativas (Guia 9)
-    └── estatico/             ContaBancaria e AppStatic: atributos e métodos static
+    ├── app/                  AppSobrescrita, AppOverrideSilencioso, AppSuperMetodo, AppContasPolimorficas, AppDespacho, AppConversoes, AppResolvidos10, AppFixacao10, AppExtras10 (Guia 10); AppHerancaContas, AppCampos, AppHierarquia, AppConstrucao, AppObject, AppResolvidos9, AppFixacao9, AppExtras9, AppAlternativas (Guia 9); AppContador, AppMetodosStatic, AppConstantes, AppFinais, AppInicializacaoEstatica, AppResolvidos11, AppFixacao11, AppExtras11 (Guia 11)
+    └── estatico/             ContaBancaria e AppStatic (código da aula 22: atributos, métodos e bloco static)
+        ├── contador/         ContaComContadorErrado, ContaNumerada: contador de instância × contador de classe (Guia 11)
+        ├── metodos/          Temperatura, Termometro, Instrumento, Microscopio: método static, sem this, ocultação (Guia 11)
+        ├── constantes/       Fisica, Versao, ClienteDaVersao, Faixas: static final, constante de compilação, final e objeto mutável (Guia 11)
+        ├── finais/           Amostra, Registro, Sigla, Protocolo, ProtocoloDeCampo: final em atributo, variável, classe e método (Guia 11)
+        ├── inicializacao/    Rastro, Base, Derivada, Carregada, TabelaPeriodica, Catalogo: ordem e momento da inicialização (Guia 11)
+        ├── exercicios/       Lote, Laboratorio, Placa, Parametros, Alarme, ContaEmPassos, Painel, ExperimentoBase/Derivado, Calibrador, Medidas (Guia 11)
+        └── erros/            exemplos que não compilam (ou falham na inicialização) de propósito, fora da compilação
 └── modulo5_abstracao/
     ├── animal/               Animal (abstract) e filhas: método abstrato emitirSom()
     ├── conta/                ContaBancaria (abstract, Comparable), ContaCorrente, ContaEspecial, Tributavel (interface)
