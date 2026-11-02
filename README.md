@@ -32,8 +32,9 @@ src/
 │   ├── classes_e_objetos/    Planta: atributos, métodos e objetos (Guia 4)
 │   ├── pilares/              Planta (private), Arvore, Flor: mapa dos quatro pilares (Guia 4)
 │   ├── construtores/         Planta (4 construtores), Estufa, Lote, Muda: construtores, this(...), sobrecarga e inicialização (Guia 5)
+│   ├── encapsulamento/       Planta (get/set, validação, this), Temperatura*, PoliticasDeAltura, Sombreamento, Coordenada, Parcela (Guia 6)
 │   ├── personagem/           Personagem: construtor, this, private, getters/setters
-│   ├── exercicios/           Amostra, Ponto, Canteiro (Guia 4); Solucao, Intervalo, Semente, ClassesDoExercicio1 (Guia 5)
+│   ├── exercicios/           Amostra, Ponto, Canteiro (Guia 4); Solucao, Intervalo, Semente, ClassesDoExercicio1 (Guia 5); Reservatorio, Termostato, Aquario, Vetor2D (Guia 6)
 │   └── app/                  AppPlanta, AppPilares e demais programas dos Guias 4 e 5 (erros/ fora da compilação)
 ├── modulo3_relacionamentos/
 │   └── agregacao/            Carro "tem um" Motor: agregação e delegação
