@@ -12,8 +12,9 @@ Código: `src/modulo1_fundamentos/`
 
 #### Módulo 2: Modelagem de Estado e Encapsulamento (Concluído — Aulas 5, 7, 8, 9, 11, 13)
 
-Código: `src/modulo2_encapsulamento/`
+Código: `src/modulo2_encapsulamento/` (`classes_e_objetos/`, `pilares/`, `personagem/`, `exercicios/`, `app/`)
 
+* Os quatro pilares (abstração, encapsulamento, herança e polimorfismo) apresentados como mapa do curso (Guia 4).
 * Classes (como moldes estruturais) e Objetos (como instâncias alocadas).
 * Construtores (padrão e sobrecarregados) e a mecânica de inicialização de estado.
 * Uso do ponteiro `this` para autorreferência e resolução de sombreamento (*shadowing*).

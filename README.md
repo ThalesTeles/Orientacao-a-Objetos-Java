@@ -29,7 +29,11 @@ src/
 │   ├── app/                  Ficha, Boletim e Lista (programas dos guias)
 │   └── erros/                exemplos que não compilam de propósito
 ├── modulo2_encapsulamento/
-│   └── personagem/           Personagem: construtor, this, private, getters/setters
+│   ├── classes_e_objetos/    Planta: atributos, métodos e objetos (Guia 4)
+│   ├── pilares/              Planta (private), Arvore, Flor: mapa dos quatro pilares (Guia 4)
+│   ├── personagem/           Personagem: construtor, this, private, getters/setters
+│   ├── exercicios/           Amostra, Ponto, Canteiro (exercícios e extra do Guia 4)
+│   └── app/                  AppPlanta, AppPilares e demais programas do Guia 4 (erros/ fora da compilação)
 ├── modulo3_relacionamentos/
 │   └── agregacao/            Carro "tem um" Motor: agregação e delegação
 └── modulo4_heranca_polimorfismo/
