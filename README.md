@@ -40,9 +40,11 @@ src/
 │   ├── herbario/             Exsicata, Curadoria, Etiqueta, Duplicata: acesso de pacote e protected (Guia 7)
 │   │   └── analise/          ExsicataComDna, DuplicataEnviada: subclasses em outro pacote
 │   ├── visibilidade/         Niveis, Vizinha, externo/{Estranha,Derivada}: matriz dos quatro níveis de acesso (Guia 7)
-│   ├── exercicios/           estacao/{coleta,relatorio}: exercício resolvido do Guia 7
+│   ├── exercicios/           estacao/{coleta,relatorio} (Guia 7); projeto, estufa, relacoes (Guia 8)
 │   ├── app/                  programas do Guia 7 (imports, níveis, protected); erros/ fora da compilação
-│   └── agregacao/            Carro "tem um" Motor: agregação e delegação
+│   ├── agregacao/            Carro, Motor, Laboratorio, Microscopio: relação tem-um e agregação (Guia 8)
+│   ├── composicao/           Experimento, Medicao, ExperimentoAberto, ExperimentoCopiavel: composição (Guia 8)
+│   └── aninhadas/            Experimento (classe interna), Cultivo (static), Bancada (classe auxiliar no arquivo) (Guia 8)
 └── modulo4_heranca_polimorfismo/
     ├── heranca/              AppHeranca, AppPolimorfismo
     │   └── conta/            ContaBancaria, ContaEspecial (extends, super, @Override)
