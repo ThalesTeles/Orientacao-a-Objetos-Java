@@ -31,9 +31,10 @@ src/
 ├── modulo2_encapsulamento/
 │   ├── classes_e_objetos/    Planta: atributos, métodos e objetos (Guia 4)
 │   ├── pilares/              Planta (private), Arvore, Flor: mapa dos quatro pilares (Guia 4)
+│   ├── construtores/         Planta (4 construtores), Estufa, Lote, Muda: construtores, this(...), sobrecarga e inicialização (Guia 5)
 │   ├── personagem/           Personagem: construtor, this, private, getters/setters
-│   ├── exercicios/           Amostra, Ponto, Canteiro (exercícios e extra do Guia 4)
-│   └── app/                  AppPlanta, AppPilares e demais programas do Guia 4 (erros/ fora da compilação)
+│   ├── exercicios/           Amostra, Ponto, Canteiro (Guia 4); Solucao, Intervalo, Semente, ClassesDoExercicio1 (Guia 5)
+│   └── app/                  AppPlanta, AppPilares e demais programas dos Guias 4 e 5 (erros/ fora da compilação)
 ├── modulo3_relacionamentos/
 │   └── agregacao/            Carro "tem um" Motor: agregação e delegação
 └── modulo4_heranca_polimorfismo/
