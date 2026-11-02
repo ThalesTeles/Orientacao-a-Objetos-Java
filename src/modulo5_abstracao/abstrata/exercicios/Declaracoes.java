@@ -16,7 +16,7 @@ public class Declaracoes {
         }
     }
 
-    /** (f) classe abstrata com método estático, chamado sem instância. */
+    /** (e) classe abstrata com método estático, chamado sem instância. */
     abstract static class Utilitaria {
         static int dobro(int x) {
             return 2 * x;
