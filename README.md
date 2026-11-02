@@ -65,9 +65,10 @@ src/
         └── erros/            exemplos que não compilam (ou falham na inicialização) de propósito, fora da compilação
 └── modulo5_abstracao/
     ├── animal/               Animal (abstract) e filhas: método abstrato emitirSom()
-    ├── conta/                ContaBancaria (abstract, Comparable), ContaCorrente, ContaEspecial, Tributavel (interface)
+    ├── conta/                ContaBancaria (abstract, Comparable), ContaCorrente, ContaEspecial, Tributavel (interface); ContaTarifada (abstract), ContaTarifaFixa, ContaTarifaPercentual (Guia 12)
+    ├── abstrata/             medicao/ (Medidor, Pluviometro, MedidorSeguro, Equipamento, Sensor: construtores em abstratas), silencio/ (sem abstract), exercicios/ (Guia 12)
     ├── seguro/               SeguroDeVida: implements Tributavel sem herdar de ContaBancaria
-    └── app/                  AppAbstrata, AppInterface, AppEscolha
+    └── app/                  AppAbstrata, AppContaGenerica, AppContasTarifadas, AppEsquecimentoSilencioso, AppConstrucaoAbstrata, AppAnimais, AppResolvidos12, AppFixacao12, AppExtras12 (Guia 12); AppInterface (Guia 13); AppEscolha (Guia 14)
 ```
 
 Os módulos seguintes entram com as próximas aulas: `modulo6_dados_excecoes_io/` e `modulo7_testes/`.

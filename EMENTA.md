@@ -45,7 +45,7 @@ Código: `src/modulo4_heranca_polimorfismo/` (`heranca/`, `estatico/` e `app/`; 
 
 Código: `src/modulo5_abstracao/`
 
-* Classes Abstratas: Modelagem de restrições de instanciação para conceitos genéricos (`ContaBancaria` abstrata) e métodos abstratos como contrato obrigatório para as filhas (`Animal.emitirSom()`).
+* Classes Abstratas: Modelagem de restrições de instanciação para conceitos genéricos (`ContaBancaria` abstrata) e métodos abstratos como contrato obrigatório para as filhas (`Animal.emitirSom()`). Contrato parcial (`ContaTarifada`: método concreto que usa um abstrato), regras do compilador para `abstract`, construtores e ordem de inicialização em classes abstratas e a armadilha do método abstrato chamado no construtor (Guia 12).
 * Interfaces: Definição de contratos de comportamento (transição do *duck typing* do Python para a rigidez do Java): `interface` e `implements`, interface como tipo, constantes de interface, implementação de várias interfaces e a diferença entre interface e herança (`Tributavel` implementada por `ContaCorrente` e por `SeguroDeVida`).
 * Classe abstrata × interface: critério de escolha (relação "é-um" com estado compartilhado × capacidade "pode-fazer"), métodos `default` e uma interface do próprio JDK (`Comparable<ContaBancaria>`).
 
