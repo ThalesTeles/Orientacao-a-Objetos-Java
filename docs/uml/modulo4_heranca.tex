@@ -1,0 +1,52 @@
+\documentclass[border=6pt]{standalone}
+\usepackage{fontspec}
+\usepackage[utf8]{inputenc}
+\usepackage{tikz}
+\usetikzlibrary{shapes.multipart,arrows.meta,calc}
+\begin{document}
+\begin{tikzpicture}[
+  font=\sffamily\footnotesize,
+  classe/.style={draw, thick, rectangle split, rectangle split parts=3,
+    align=left, inner xsep=5pt, inner ysep=3pt, fill=white},
+  geral/.style={-{Triangle[open, length=3mm, width=3mm]}, thick}
+]
+% raiz da hierarquia
+\node[classe, text width=4.6cm] (obj) at (0,7.2) {%
+  {\centering \textbf{Object}\par}
+  \nodepart{two}\phantom{x}
+  \nodepart{three}+ toString() : String\\+ equals(obj : Object) : boolean\\+ hashCode() : int\\+ getClass() : Class};
+% família biológica
+\node[classe, text width=4.2cm] (org) at (-4.9,2.4) {%
+  {\centering \textbf{Organismo}\par}
+  \nodepart{two}- nome : String
+  \nodepart{three}+ Organismo(nome : String)\\+ getNome() : String};
+\node[classe, text width=4.4cm] (pla) at (-7.2,-2.2) {%
+  {\centering \textbf{Planta}\par}
+  \nodepart{two}- alturaCm : float
+  \nodepart{three}+ Planta(nome : String,\\\hspace*{1.2em}alturaCm : float)\\+ getAlturaCm() : float};
+\node[classe, text width=3.9cm] (ani) at (-2.0,-2.2) {%
+  {\centering \textbf{Animal}\par}
+  \nodepart{two}- patas : int
+  \nodepart{three}+ Animal(nome : String,\\\hspace*{1.2em}patas : int)\\+ getPatas() : int};
+\node[classe, text width=4.6cm] (cac) at (-7.2,-6.8) {%
+  {\centering \textbf{Cactacea}\par}
+  \nodepart{two}- temEspinhos : boolean
+  \nodepart{three}+ Cactacea(nome : String,\\\hspace*{1.2em}alturaCm : float,\\\hspace*{1.2em}temEspinhos : boolean)\\+ Cactacea(nome : String)\\+ temEspinhos() : boolean};
+% família bancária
+\node[classe, text width=4.8cm] (cb) at (5.4,2.4) {%
+  {\centering \textbf{ContaBancaria}\par}
+  \nodepart{two}- saldo : float\\- titular : String\\- numero : int
+  \nodepart{three}+ ContaBancaria(titular : String,\\\hspace*{1.2em}numero : int, saldoInicial : float)\\+ depositar(valor : float) : void\\+ getSaldo() : float\\+ getTitular() : String};
+\node[classe, text width=4.8cm] (ce) at (5.4,-3.4) {%
+  {\centering \textbf{ContaEspecial}\par}
+  \nodepart{two}- limiteCredito : float
+  \nodepart{three}+ ContaEspecial(titular : String,\\\hspace*{1.2em}numero : int, saldoInicial : float,\\\hspace*{1.2em}limiteCredito : float)\\+ getLimiteCredito() : float};
+% generalização: seta cheia vazada, do filho até o pai
+\draw[geral] (org.north) -- ++(0,1.2) -| ($(obj.south)+(-1.2,0)$);
+\draw[geral] (cb.north) -- ++(0,1.2) -| ($(obj.south)+(1.2,0)$);
+\draw[geral] (pla.north) -- ++(0,0.9) -| ($(org.south)+(-1.0,0)$);
+\draw[geral] (ani.north) -- ++(0,0.9) -| ($(org.south)+(1.0,0)$);
+\draw[geral] (cac.north) -- (pla.south);
+\draw[geral] (ce.north) -- (cb.south);
+\end{tikzpicture}
+\end{document}

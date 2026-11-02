@@ -47,7 +47,13 @@ src/
 │   └── aninhadas/            Experimento (classe interna), Cultivo (static), Bancada (classe auxiliar no arquivo) (Guia 8)
 └── modulo4_heranca_polimorfismo/
     ├── heranca/              AppHeranca, AppPolimorfismo
-    │   └── conta/            ContaBancaria, ContaEspecial (extends, super, @Override)
+    │   ├── conta/            ContaBancaria, ContaEspecial (extends, super, @Override)
+    │   ├── seres/            Organismo, Planta, Cactacea, Animal: hierarquia, super(...) e this(...) (Guia 9)
+    │   ├── construcao/       Organismo, Planta, Cactacea, Colecao com rastros: ordem de construção (Guia 9)
+    │   ├── objeto/           Amostra, Exemplar, ExemplarHerbario: Object, toString, equals e super.toString() (Guia 9)
+    │   ├── exercicios/       Servidor, Professor, Alfa/Beta/Gama, ContaPoupanca, Semente/Fruto/Laranja, Sensor, Epifita... (Guia 9)
+    │   └── erros/            exemplos que não compilam de propósito (fora da compilação)
+    ├── app/                  AppHerancaContas, AppCampos, AppHierarquia, AppConstrucao, AppObject, AppResolvidos9, AppFixacao9, AppExtras9 (Guia 9)
     └── estatico/             ContaBancaria e AppStatic: atributos e métodos static
 └── modulo5_abstracao/
     ├── animal/               Animal (abstract) e filhas: método abstrato emitirSom()
