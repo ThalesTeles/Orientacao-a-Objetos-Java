@@ -69,9 +69,14 @@ src/
     ├── abstrata/             medicao/ (Medidor, Pluviometro, MedidorSeguro, Equipamento, Sensor: construtores em abstratas), silencio/ (sem abstract), exercicios/ (Guia 12)
     ├── seguro/               SeguroDeVida: implements Tributavel sem herdar de ContaBancaria
     └── app/                  AppAbstrata, AppContaGenerica, AppContasTarifadas, AppEsquecimentoSilencioso, AppConstrucaoAbstrata, AppAnimais, AppResolvidos12, AppFixacao12, AppExtras12 (Guia 12); AppInterface (Guia 13); AppEscolha (Guia 14)
+└── modulo6_dados_excecoes_io/
+    ├── colecoes/
+    │   ├── estoque/          Produto (equals/hashCode por código), Estoque (lista encapsulada), EstoqueVazando (Guia 15)
+    │   └── exercicios/       ListaDeInteiros: array que cresce, em miniatura (Guia 15)
+    └── app/                  AppLimiteArray, AppCapacidade, AppArrayList, AppGenericos, AppWrappers, AppInterfaceList, AppPolimorfismoLista, AppRemocao, AppOrdenacaoLista, AppBancoEmLista, AppResolvidos15, AppFixacao15, AppExtras15, AppEncapsulamentoLista (Guia 15); erros/ fora da compilação
 ```
 
-Os módulos seguintes entram com as próximas aulas: `modulo6_dados_excecoes_io/` e `modulo7_testes/`.
+O módulo `modulo7_testes/` entra com as próximas aulas.
 
 | Módulo | Pasta | Aulas |
 |--------|-------|-------|
