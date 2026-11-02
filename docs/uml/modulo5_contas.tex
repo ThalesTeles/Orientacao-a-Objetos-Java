@@ -1,0 +1,48 @@
+\documentclass[border=6pt]{standalone}
+\usepackage{fontspec}
+\usepackage[utf8]{inputenc}
+\usepackage{tikz}
+\usetikzlibrary{shapes.multipart,arrows.meta,calc}
+\begin{document}
+\begin{tikzpicture}[
+  font=\sffamily\footnotesize,
+  classe/.style={draw, thick, rectangle split, rectangle split parts=3,
+    align=left, inner xsep=5pt, inner ysep=3pt, fill=white},
+  geral/.style={-{Triangle[open, length=3mm, width=3mm]}, thick},
+  real/.style={-{Triangle[open, length=3mm, width=3mm]}, thick, dash pattern=on 4pt off 3pt}
+]
+% interfaces (estereótipo «interface»)
+\node[classe, text width=5.0cm] (trib) at (-3.6,0.4) {%
+  {\centering\textit{\guillemotleft interface\guillemotright}\\\textbf{Tributavel}\par}
+  \nodepart{two}\underline{+ ALIQUOTA\_PADRAO : float}
+  \nodepart{three}+ calcularTributos() : float\\+ resumoTributos() : String};
+\node[classe, text width=5.4cm] (comp) at (5.6,5.3) {%
+  {\centering\textit{\guillemotleft interface\guillemotright}\\\textbf{Comparable}$\langle$\textbf{ContaBancaria}$\rangle$\par}
+  \nodepart{two}\phantom{x}
+  \nodepart{three}+ compareTo(outra : ContaBancaria) : int};
+% classe abstrata (nome em itálico)
+\node[classe, text width=7.4cm] (cb) at (5.6,0.4) {%
+  {\centering \textbf{\textit{ContaBancaria}}\par}
+  \nodepart{two}- saldo : float\\- titular : String\\- numero : int\\\underline{- proximoNumero : int}\\\underline{- totalContasCriadas : int}
+  \nodepart{three}+ ContaBancaria(titular : String, saldoInicial : float)\\+ sacar(valor : float) : boolean\\+ depositar(valor : float) : void\\\# debitar(valor : float) : void\\+ getSaldo() : float\\+ compareTo(outra : ContaBancaria) : int\\+ toString() : String};
+\node[classe, text width=4.2cm] (cc) at (0.8,-5.2) {%
+  {\centering \textbf{ContaCorrente}\par}
+  \nodepart{two}\phantom{x}
+  \nodepart{three}+ ContaCorrente(titular : String,\\\hspace*{1.2em}saldoInicial : float)\\+ calcularTributos() : float};
+\node[classe, text width=4.2cm] (ce) at (8.6,-5.2) {%
+  {\centering \textbf{ContaEspecial}\par}
+  \nodepart{two}- limiteCredito : float
+  \nodepart{three}+ sacar(valor : float) : boolean\\+ getLimiteCredito() : float};
+\node[classe, text width=4.2cm] (sv) at (-6.2,-5.2) {%
+  {\centering \textbf{SeguroDeVida}\par}
+  \nodepart{two}\underline{- IOF : float}\\- segurado : String\\- valorApolice : float
+  \nodepart{three}+ calcularTributos() : float};
+% generalização (herança): seta cheia vazada até a superclasse
+\draw[geral] (cc.north) -- ++(0,0.9) -| ($(cb.south)+(-1.6,0)$);
+\draw[geral] (ce.north) -- ++(0,0.9) -| ($(cb.south)+(1.6,0)$);
+% realização (implements): tracejada com seta vazada até a interface
+\draw[real] (cb.north) -- (comp.south);
+\draw[real] (cc.north west) ++(0.7,0) -- ++(0,0.8) |- ($(trib.south)+(1.4,-0.9)$) -- ($(trib.south)+(1.4,0)$);
+\draw[real] (sv.north) -- ($(trib.south)+(-1.4,0)$);
+\end{tikzpicture}
+\end{document}
