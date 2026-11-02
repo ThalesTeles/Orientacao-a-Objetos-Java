@@ -1,5 +1,9 @@
 import java.util.ArrayList;
 import java.util.Scanner;
+import modulo5_abstracao.animal.Animal;
+import modulo5_abstracao.animal.Cachorro;
+import modulo5_abstracao.animal.Gato;
+import modulo5_abstracao.animal.Papagaio;
 void main(){
 
     Animal c1 = new Cachorro("Marrom", "Poodle", 0.9, 80);
@@ -25,14 +29,19 @@ void main(){
         System.out.println("===============");
     }
 
+    Scanner sc = new Scanner(System.in);   // criado uma vez, fora do laço
     while (true) {
-        Scanner sc = new Scanner(System.in);
         System.out.println("Digite qual animal você quer criar: ");
         System.out.println("1 - Cachorro");
         System.out.println("2 - Gato");
         System.out.println("3 - Papagaio");
+        System.out.println("0 - Sair");
 
         String opcao = sc.next();
+        if (opcao.equals("0")) {
+            System.out.println("Encerrando.");
+            break;
+        }
         String raca;
         switch (opcao) {
             case "1":
