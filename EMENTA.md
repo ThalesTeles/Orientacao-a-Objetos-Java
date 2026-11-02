@@ -22,10 +22,11 @@ Código: `src/modulo2_encapsulamento/` (`classes_e_objetos/`, `pilares/`, `const
 
 #### Módulo 3: Estrutura, Relacionamentos e Modularidade (Concluído — Aulas 8, 9, 13, 14)
 
-Código: `src/modulo3_relacionamentos/`
+Código: `src/modulo3_relacionamentos/` (`herbario/`, `visibilidade/`, `exercicios/`, `app/` no Guia 7; `agregacao/`)
 
 * Organização física do projeto (Packages) e resolução de dependências por meio de `import`.
 * Modificador `protected` e o controle de visibilidade entre diferentes pacotes.
+* Acesso de pacote, nome qualificado, `import` (tipo simples, sob demanda, `java.base` implícito em arquivo compacto), classpath, `javac -d`, `java -cp` e JAR; regra do tipo da referência no `protected` e construtor `protected` (Guia 7).
 * Relacionamentos entre instâncias: Agregação e Composição (análise da Relação "todo-parte").
 * Classes Aninhadas (Inner Classes) e as regras de visibilidade e declaração por arquivo `.java`.
 
