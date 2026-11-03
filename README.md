@@ -128,6 +128,31 @@ Também há o `pom-junit.xml`, **opcional**, só para demonstrar o Maven sem tra
 | 5. Contratos e Abstração | `modulo5_abstracao/` | 22–23, 25–26 |
 | 6. Dados, Exceções e Persistência | `modulo6_dados_excecoes_io/` | 28–29, 31–34 |
 | 7. Engenharia e Qualidade | `modulo7_testes/` | 26, 30, 35 |
+| 8. Projeto Prático Aplicado | `modulo8_projeto/` | 27, 30, 36, 37 |
+
+### Módulo 8: o projeto de referência (Guia 20)
+
+`src/modulo8_projeto/` traz um sistema completo de **biblioteca** (terminal, persistência em `.txt`), usado como exemplo de como estruturar o projeto da Mostra. Ele **não** é um dos três modelos que a aluna pode escolher (Banco, Estoque e Herbário): serve de referência de organização, de diagrama, de testes e de roteiro de demonstração.
+
+```
+modulo8_projeto/
+├── biblioteca/
+│   ├── dominio/          ItemDoAcervo (abstrata), Livro, Revista, Dvd, Emprestavel (interface), Leitor, Emprestimo, Biblioteca (coleções), exceções
+│   ├── persistencia/     RepositorioDaBiblioteca, FormatoDeLinha (só ele conhece o formato), ArquivoInvalidoException
+│   └── menu/             Menu: lê, chama o domínio e imprime (relógio e fluxos recebidos prontos)
+├── testes/               BibliotecaTest, RepositorioDaBibliotecaTest, MenuTest (34 testes)
+├── revisao/              EmprestimoRascunho: a primeira versão, com os defeitos achados no code review
+├── exercicios/           PedidoSuspeito (fixação 5), LimiteDoAnoTest (fixação 6)
+├── app/                  AppBiblioteca (o programa), AppDemonstracaoBiblioteca (roteiro reproduzível), AppFixacao20
+└── erros/                não compilam (ou falham) de propósito: ErroItemSemImplementar, ErroNewDeClasseAbstrata, ErroExcecaoNaoTratada, ErroRascunhoIndiceFora
+```
+
+Para usar o programa de verdade (os dados ficam em `dados/biblioteca/`, ignorada pelo Git), com as classes já compiladas em `out/`:
+
+```
+java -cp out src/modulo8_projeto/app/AppBiblioteca.java
+java -cp out src/modulo8_projeto/app/AppDemonstracaoBiblioteca.java
+```
 
 ## Objetivo Final
 

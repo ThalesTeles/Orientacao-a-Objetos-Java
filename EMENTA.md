@@ -67,10 +67,12 @@ Código: `src/modulo7_testes/` (`conta/`, `colecoes/`, `persistencia/`, `ciclo/`
 
 #### Módulo 8: Projeto Prático Aplicado (Apresentado na Aula 27; desenvolvido em paralelo aos Módulos 6–7; Aulas 27, 30, 36–37)
 
-* Apresentação dos Requisitos: Escolha de um dos 3 modelos de projeto (sistemas baseados em terminal/CLI com persistência em TXT).
+* Apresentação dos Requisitos: Escolha de um dos 3 modelos de projeto (sistemas baseados em terminal/CLI com persistência em TXT): **Banco** (contas, a hierarquia do curso), **Estoque** (produtos e movimentações, como no `gerenciamento-estoque`) ou **Herbário** (exsicatas e coletas, a partir de `modulo3_relacionamentos/herbario`).
 * Modelagem Arquitetural: Desenho de classes em UML e definição dos testes para o projeto.
 * Desenvolvimento Iterativo: cada módulo termina com uma tarefa extra-classe aplicando o conteúdo ao projeto.
 * Revisão de Código e Mostra Pedagógica Final.
+
+Código: `src/modulo8_projeto/` (`biblioteca/` com `dominio/`, `persistencia/` e `menu/`; `testes/`, `revisao/`, `exercicios/`, `app/`: o Guia 20 cobre as Aulas 27, 30, 36 e 37 com um projeto de referência, a Biblioteca, que mostra o caminho do escopo e dos requisitos ao diagrama de classes, à estrutura em pacotes, à integração, ao *code review* e ao roteiro da demonstração para a Mostra)
 
 O cronograma com as datas está em [Cronograma de Aulas](CRONOGRAMA-AULAS.md) e o conteúdo de cada encontro, em [Plano de Aula](PLANO-DE-AULA.md).
 
