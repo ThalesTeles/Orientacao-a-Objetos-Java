@@ -143,7 +143,7 @@ modulo8_projeto/
 ├── testes/               BibliotecaTest, RepositorioDaBibliotecaTest, MenuTest (34 testes)
 ├── revisao/              EmprestimoRascunho: a primeira versão, com os defeitos achados no code review
 ├── exercicios/           PedidoSuspeito e PedidoRevisado (resolvido 2), LimiteDoAnoTest (fixação 4)
-├── app/                  AppBiblioteca (o programa), AppDemonstracaoBiblioteca (roteiro reproduzível), AppFixacao20, AppResolvidos20, AppResolvidos20
+├── app/                  AppBiblioteca (o programa), AppDemonstracaoBiblioteca (roteiro reproduzível), AppFixacao20, AppResolvidos20
 └── erros/                não compilam (ou falham) de propósito: ErroItemSemImplementar, ErroNewDeClasseAbstrata, ErroExcecaoNaoTratada, ErroRascunhoIndiceFora
 ```
 
