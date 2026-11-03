@@ -11,3 +11,9 @@ EXERCICIOS_AULA_*.md
 
 # Arquivos gerados pelos programas do Guia 18
 dados/
+
+# Guia 19: jar do JUnit (Console Launcher), saída do Maven e do javac
+lib/
+target/
+out/
+!pom-junit.xml

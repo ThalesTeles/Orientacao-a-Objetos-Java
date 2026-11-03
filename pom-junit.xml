@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Demonstração opcional (Guia 19): roda os testes do módulo 7 com o Maven, SEM transformar o repositório em
+  um projeto Maven. O arquivo não se chama pom.xml de propósito, para o VS Code não trocar o modo do projeto.
+
+      mvn -f pom-junit.xml test
+
+  O Maven procura os fontes em src/main/java e src/test/java; aqui apontamos as duas pastas para src/ e
+  separamos o que é código (includes) do que é teste (testIncludes).
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>br.com.profia</groupId>
+  <artifactId>oo-java-tc44e</artifactId>
+  <version>1.0</version>
+
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <maven.compiler.release>25</maven.compiler.release>
+    <junit.version>5.14.4</junit.version>
+  </properties>
+
+  <dependencies>
+    <dependency>
+      <groupId>org.junit.jupiter</groupId>
+      <artifactId>junit-jupiter</artifactId>
+      <version>${junit.version}</version>
+      <scope>test</scope>
+    </dependency>
+  </dependencies>
+
+  <build>
+    <sourceDirectory>src</sourceDirectory>
+    <testSourceDirectory>src</testSourceDirectory>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <version>3.13.0</version>
+        <configuration>
+          <includes>
+            <include>modulo5_abstracao/conta/**</include>
+            <include>modulo6_dados_excecoes_io/colecoes/banco/**</include>
+            <include>modulo6_dados_excecoes_io/colecoes/estoque/**</include>
+            <include>modulo6_dados_excecoes_io/excecoes/conta/**</include>
+            <include>modulo6_dados_excecoes_io/persistencia/conta/**</include>
+          </includes>
+          <testIncludes>
+            <testInclude>modulo7_testes/**</testInclude>
+          </testIncludes>
+          <testExcludes>
+            <testExclude>modulo7_testes/app/**</testExclude>
+            <testExclude>modulo7_testes/erros/**</testExclude>
+          </testExcludes>
+        </configuration>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-surefire-plugin</artifactId>
+        <version>3.5.2</version>
+      </plugin>
+    </plugins>
+  </build>
+</project>
