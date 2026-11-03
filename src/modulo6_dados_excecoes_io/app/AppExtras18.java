@@ -6,6 +6,7 @@ import java.nio.file.Path;
 import java.nio.file.StandardCopyOption;
 import java.nio.file.StandardOpenOption;
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.List;
 import java.util.Scanner;
 import modulo5_abstracao.conta.ContaBancaria;
@@ -57,6 +58,6 @@ void main() throws IOException {
             nomes.add(caminho.getFileName().toString());
         }
     }
-    nomes.sort(null);
+    Collections.sort(nomes);
     System.out.println(nomes);
 }

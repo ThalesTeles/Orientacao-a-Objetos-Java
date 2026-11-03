@@ -35,9 +35,8 @@ void resolvido1() throws IOException, ArquivoInvalidoException {
     } catch (IllegalArgumentException e) {
         System.out.println("recusado: " + e.getMessage());
     }
-    new ArquivoDeProdutos(Path.of("dados", "nao-existe-produtos.txt")).carregar()
-        .forEach(p -> System.out.println("não deveria imprimir " + p));
-    System.out.println("arquivo inexistente: lista vazia");
+    List<Produto> nenhum = new ArquivoDeProdutos(Path.of("dados", "nao-existe-produtos.txt")).carregar();
+    System.out.println("arquivo inexistente: " + nenhum.size() + " produtos");
 }
 
 void resolvido2() throws IOException {

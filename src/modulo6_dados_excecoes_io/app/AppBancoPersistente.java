@@ -35,7 +35,11 @@ void executar(Banco banco, String comando) {
                 conta.sacar(Float.parseFloat(p[2]));
             }
         }
-        case "listar" -> banco.listarPorNumero().forEach(System.out::println);
+        case "listar" -> {
+            for (ContaBancaria conta : banco.listarPorNumero()) {
+                System.out.println(conta);
+            }
+        }
         default -> System.out.println("Comando desconhecido: " + p[0]);
     }
 }
@@ -47,7 +51,9 @@ void main(String[] args) {
 
     try {
         List<ContaBancaria> lidas = repositorio.carregar();
-        lidas.forEach(banco::abrir);
+        for (ContaBancaria conta : lidas) {
+            banco.abrir(conta);
+        }
         System.out.println(lidas.isEmpty()
             ? "Sem contas salvas: começamos com o banco vazio."
             : lidas.size() + " conta(s) carregada(s) de " + arquivo + ".");
