@@ -15,7 +15,7 @@ Para acompanhamento do progresso, cronograma e diretrizes teóricas, consulte os
 
 ## Estrutura do Repositório
 
-O projeto é um diretório Java não gerenciado (sem Maven/Gradle), focado na compreensão pura da linguagem. O código está organizado **por módulo e conteúdo** dentro de `src/`, seguindo a [Ementa](/EMENTA.md). Cada pasta de módulo é também um pacote Java:
+O projeto é um diretório Java não gerenciado (sem Maven/Gradle; o `pom-junit.xml` é só uma demonstração opcional do Módulo 7), focado na compreensão pura da linguagem. O código está organizado **por módulo e conteúdo** dentro de `src/`, seguindo a [Ementa](/EMENTA.md). Cada pasta de módulo é também um pacote Java:
 
 ```
 src/
@@ -86,7 +86,38 @@ src/
     └── app/                  AppLimiteArray, AppCapacidade, AppArrayList, AppGenericos, AppWrappers, AppInterfaceList, AppPolimorfismoLista, AppRemocao, AppOrdenacaoLista, AppBancoEmLista, AppResolvidos15, AppFixacao15, AppExtras15, AppEncapsulamentoLista (Guia 15); AppBuscaLinear, AppMapa, AppPercurso, AppConjuntos, AppHash, AppOrdem, AppBancoEmMapa, AppResolvidos16, AppFixacao16, AppExtras16 (Guia 16); AppHierarquiaExcecoes, AppMetodosThrowable, AppMenu, AppMultiCatch, AppFinally, AppRecursos, AppSaqueIgnorado, AppSaque, AppPropagacao, AppEncadeamento, AppBancoComExcecoes, AppPraticas, AppResolvidos17, AppFixacao17, AppExtras17 (Guia 17); AppSemPersistencia, AppCaminhos, AppCodificacao, AppEscritaSimples, AppEscritaBuffer, AppAberturaDoArquivo, AppModoAntigo, AppLocale, AppFormato, AppLeituraSimples, AppLeituraComBuffer, AppSplit, AppExcecoesDeArquivo, AppReconstrucao, AppArquivoCorrompido, AppSalvarIngenuo, AppBancoPersistente, AppResolvidos18, AppFixacao18, AppExtras18 (Guia 18; os arquivos de teste saem em `dados/`, ignorada pelo Git); erros/ fora da compilação
 ```
 
-O módulo `modulo7_testes/` entra com as próximas aulas.
+```
+└── modulo7_testes/
+    ├── conta/                ContaBancariaTest, ContaEspecialTest, ContaSeguraTest, BancoSeguroTest: testes do domínio bancário (Guia 19)
+    ├── colecoes/             EstoqueTest, ProdutoTest, BancoTest: testes de List, Map e equals/hashCode (Guia 19)
+    ├── persistencia/         RepositorioDeContasTest: arquivo de verdade em pasta temporária, @TempDir (Guia 19)
+    ├── ciclo/                CicloDeVidaTest, CicloPorClasseTest: @BeforeAll, @BeforeEach, @AfterEach, @AfterAll e @TestInstance (Guia 19)
+    ├── recursos/             AssercoesTest, RecursosDoJUnitTest: catálogo de asserções, @Nested, @DisplayName, @Disabled, @Tag, suposições (Guia 19)
+    ├── apoio/                CapturaDeSaida: lê o que o código imprimiu e devolve o System.out no fim
+    ├── mini/                 MeuTeste, MiniRunner, ContaDoMiniTest: um executor de testes de 60 linhas, para ver o que o JUnit faz por dentro
+    ├── exercicios/           AlmoxarifadoTest, PrevisaoDeCicloTest, ContaSeguraComDefeitosTest e Corrigida (resolvidos); MatematicaTest, ArquivoDeProdutosTest, ContaSeguraDepositoTest, Vencimento*, TraducaoDoPytestTest (fixação); ExtrasTest
+    ├── app/                  AppTesteManual (o "teste" de quem roda o main), AppMiniRunner
+    └── erros/                testes que reprovam de propósito (fora da compilação): TestesQueFalham, TesteFragil, TesteQueNaoTestaNada, ClassificacaoDosResultados, ToleranciaDoDelta, TributosDeSaldoNegativo
+```
+
+### Como compilar e rodar os testes (Módulo 7)
+
+Os testes usam o JUnit 5, que não vem no JDK. Sem IDE e sem ferramenta de build, basta um único arquivo `.jar` (o *Console Launcher*), baixado uma vez para a pasta `lib/` (ignorada pelo Git):
+
+```
+mkdir -p lib
+curl -fL -o lib/junit-platform-console-standalone-1.14.4.jar \
+  https://repo.maven.apache.org/maven2/org/junit/platform/junit-platform-console-standalone/1.14.4/junit-platform-console-standalone-1.14.4.jar
+
+# compila o projeto inteiro (os testes precisam do jar no classpath)
+javac -g -Xlint:all -cp lib/junit-platform-console-standalone-1.14.4.jar -d out \
+  $(find src -name '*.java' -not -path '*/erros/*' -not -path '*/app/*')
+
+# roda todos os testes
+java -jar lib/junit-platform-console-standalone-1.14.4.jar execute --class-path out --scan-class-path
+```
+
+Também há o `pom-junit.xml`, **opcional**, só para demonstrar o Maven sem transformar o repositório em projeto Maven (`mvn -f pom-junit.xml test`). Ele não se chama `pom.xml` de propósito: assim o VS Code não troca o modo do projeto.
 
 | Módulo | Pasta | Aulas |
 |--------|-------|-------|

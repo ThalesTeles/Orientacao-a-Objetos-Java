@@ -57,9 +57,9 @@ Código: `src/modulo6_dados_excecoes_io/` (`persistencia/{conta,exercicios}/`: o
 * Tratamento de Exceções: Hierarquia de erros, blocos `try/catch/finally` e propagação com `throws`.
 * Persistência de Dados e I/O: Leitura e escrita de arquivos de texto puro (`.txt`) e gerenciamento de recursos.
 
-#### Módulo 7: Engenharia e Qualidade de Software (Pendente — UML incorporada aos Módulos 4–6; Aulas 26, 30, 35)
+#### Módulo 7: Engenharia e Qualidade de Software (Em andamento — UML incorporada aos Módulos 4–6; Aula 35 no Guia 19)
 
-Código: `src/modulo7_testes/`
+Código: `src/modulo7_testes/` (`conta/`, `colecoes/`, `persistencia/`, `ciclo/`, `recursos/`, `apoio/`, `mini/`, `exercicios/`, `app/`: o Guia 19 cobre a Aula 35, com `@Test`, o padrão preparar–executar–verificar, as asserções (`assertEquals` com tolerância, `assertThrows`, `assertAll`), o ciclo de vida (`@BeforeEach`, `@AfterEach`, `@BeforeAll`, `@AfterAll`, uma instância por teste), testes parametrizados, `@Nested`, `@TempDir`, testes do domínio bancário, das coleções e da persistência, testes frágeis e mutantes, e como rodar sem IDE com o *Console Launcher* e, opcionalmente, com o Maven (`pom-junit.xml`))
 
 * Noções de UML: Diagramação estrutural básica, introduzida gradualmente a cada conceito novo e consolidada na modelagem do projeto.
 * Testes de Unidade: JUnit 5 habilitado pelo suporte nativo do VS Code (sem ferramenta de build) e validação automatizada do comportamento das classes.
