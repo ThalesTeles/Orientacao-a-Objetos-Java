@@ -6,7 +6,7 @@ import modulo8_projeto.biblioteca.dominio.Leitor;
 import modulo8_projeto.biblioteca.dominio.Livro;
 import modulo8_projeto.biblioteca.dominio.Revista;
 
-// Guia 20: confere a previsão da fixação 4 (multas) e mostra o estado do exemplo do exercício resolvido de leitura.
+// Guia 20: confere a previsão da fixação 3 (multas).
 void main() throws BibliotecaException {
     Biblioteca b = new Biblioteca();
     b.adicionar(new Livro(1, "Dom Casmurro", 1899, "Machado de Assis"));

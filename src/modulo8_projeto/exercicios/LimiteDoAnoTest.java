@@ -8,7 +8,7 @@ import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.ValueSource;
 
-/** Fixação 6 do Guia 20: os valores de fronteira que faltavam no teste do ano do item. */
+/** Fixação 4 do Guia 20: os valores de fronteira que faltavam no teste do ano do item. */
 class LimiteDoAnoTest {
 
     @ParameterizedTest

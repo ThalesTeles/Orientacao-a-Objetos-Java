@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Fixação 5 do Guia 20: código que compila e roda, mas que um code review recusaria.
+ * Exercício resolvido 2 do Guia 20: código que compila e roda, mas que um code review recusaria.
  * Os defeitos estão listados nas respostas do guia; este arquivo não é para ser imitado.
  */
 public class PedidoSuspeito {

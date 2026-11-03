@@ -43,7 +43,7 @@ public class Menu {
         int opcao;
         do {
             mostrarOpcoes();
-            opcao = lerInteiro("Opção: ", -1);
+            opcao = lerInteiro("Opção: ");
             try {
                 tratar(opcao);
             } catch (BibliotecaException | IllegalArgumentException e) {
@@ -70,25 +70,25 @@ public class Menu {
         switch (opcao) {
             case 1 -> listarAcervo();
             case 2 -> {
-                Emprestimo e = biblioteca.emprestar(lerInteiro("Código do item: ", 0),
-                        lerInteiro("Matrícula do leitor: ", 0), hoje);
+                Emprestimo e = biblioteca.emprestar(lerInteiro("Código do item: "),
+                        lerInteiro("Matrícula do leitor: "), hoje);
                 saida.println("Emprestado: " + e.getItem().getTitulo() + " a " + e.getLeitor().getNome()
                         + ". Devolver até " + e.dataPrevista() + ".");
             }
             case 3 -> {
-                double multa = biblioteca.devolver(lerInteiro("Código do item: ", 0), hoje);
+                double multa = biblioteca.devolver(lerInteiro("Código do item: "), hoje);
                 saida.println(multa == 0 ? "Devolvido no prazo." : String.format("Devolvido com atraso. Multa: R$ %.2f", multa));
             }
             case 4 -> {
                 int codigo = biblioteca.proximoCodigo();
                 String titulo = lerTexto("Título: ");
                 String autor = lerTexto("Autor: ");
-                int ano = lerInteiro("Ano: ", 0);
+                int ano = lerInteiro("Ano: ");
                 biblioteca.adicionar(new Livro(codigo, titulo, ano, autor));
                 saida.println("Livro cadastrado com o código " + codigo + ".");
             }
             case 5 -> {
-                int matricula = lerInteiro("Matrícula: ", 0);
+                int matricula = lerInteiro("Matrícula: ");
                 biblioteca.adicionar(new Leitor(matricula, lerTexto("Nome: ")));
                 saida.println("Leitor cadastrado.");
             }
@@ -119,15 +119,15 @@ public class Menu {
         }
     }
 
-    /** Lê um inteiro; texto inválido vira mensagem e nova tentativa. Fim da entrada devolve {@code padraoNoFim}. */
-    private int lerInteiro(String pergunta, int padraoNoFim) {
+    /** Lê um inteiro; texto inválido vira mensagem e nova tentativa. Se a entrada acabar, devolve 0 (que no menu é "sair"). */
+    private int lerInteiro(String pergunta) {
         while (true) {
             String linha;
             try {
                 linha = lerLinha(pergunta);
             } catch (NoSuchElementException e) {
                 saida.println();
-                return padraoNoFim == -1 ? 0 : padraoNoFim;
+                return 0;
             }
             try {
                 return Integer.parseInt(linha.trim());

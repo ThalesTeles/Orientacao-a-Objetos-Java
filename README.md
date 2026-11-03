@@ -142,8 +142,8 @@ modulo8_projeto/
 │   └── menu/             Menu: lê, chama o domínio e imprime (relógio e fluxos recebidos prontos)
 ├── testes/               BibliotecaTest, RepositorioDaBibliotecaTest, MenuTest (34 testes)
 ├── revisao/              EmprestimoRascunho: a primeira versão, com os defeitos achados no code review
-├── exercicios/           PedidoSuspeito (fixação 5), LimiteDoAnoTest (fixação 6)
-├── app/                  AppBiblioteca (o programa), AppDemonstracaoBiblioteca (roteiro reproduzível), AppFixacao20
+├── exercicios/           PedidoSuspeito e PedidoRevisado (resolvido 2), LimiteDoAnoTest (fixação 4)
+├── app/                  AppBiblioteca (o programa), AppDemonstracaoBiblioteca (roteiro reproduzível), AppFixacao20, AppResolvidos20, AppResolvidos20
 └── erros/                não compilam (ou falham) de propósito: ErroItemSemImplementar, ErroNewDeClasseAbstrata, ErroExcecaoNaoTratada, ErroRascunhoIndiceFora
 ```
 
