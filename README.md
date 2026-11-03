@@ -75,7 +75,12 @@ src/
     │   ├── banco/            Banco (Map<número, conta>), BancoEmLista (busca linear para comparar) (Guia 16)
     │   ├── hash/             ProdutoSemHash, ProdutoMutavel, ChaveContada, TabelaHashDidatica: equals/hashCode e tabela de hash (Guia 16)
     │   └── exercicios/       ListaDeInteiros (Guia 15); ChaveColidente, PontoHashParcial, PontoHashViolado (Guia 16)
-    └── app/                  AppLimiteArray, AppCapacidade, AppArrayList, AppGenericos, AppWrappers, AppInterfaceList, AppPolimorfismoLista, AppRemocao, AppOrdenacaoLista, AppBancoEmLista, AppResolvidos15, AppFixacao15, AppExtras15, AppEncapsulamentoLista (Guia 15); AppBuscaLinear, AppMapa, AppPercurso, AppConjuntos, AppHash, AppOrdem, AppBancoEmMapa, AppResolvidos16, AppFixacao16, AppExtras16 (Guia 16); erros/ fora da compilação
+    ├── excecoes/
+    │   ├── pilha/            Cadeia: três métodos encadeados para ler uma pilha de chamadas (Guia 17)
+    │   ├── conta/            BancoException (raiz verificada), SaldoInsuficienteException, ContaInexistenteException, ContaSegura, BancoSeguro (Guia 17)
+    │   ├── recursos/         Recurso (AutoCloseable): try-with-resources e exceções suprimidas (Guia 17)
+    │   └── exercicios/       LeituraForaDaFaixaException, SensorDeEstufa, Entrada, Matematica, LeitorRuim; almoxarifado/ (Guia 17)
+    └── app/                  AppLimiteArray, AppCapacidade, AppArrayList, AppGenericos, AppWrappers, AppInterfaceList, AppPolimorfismoLista, AppRemocao, AppOrdenacaoLista, AppBancoEmLista, AppResolvidos15, AppFixacao15, AppExtras15, AppEncapsulamentoLista (Guia 15); AppBuscaLinear, AppMapa, AppPercurso, AppConjuntos, AppHash, AppOrdem, AppBancoEmMapa, AppResolvidos16, AppFixacao16, AppExtras16 (Guia 16); AppHierarquiaExcecoes, AppMetodosThrowable, AppMenu, AppMultiCatch, AppFinally, AppRecursos, AppSaqueIgnorado, AppSaque, AppPropagacao, AppEncadeamento, AppBancoComExcecoes, AppPraticas, AppResolvidos17, AppFixacao17, AppExtras17 (Guia 17); erros/ fora da compilação
 ```
 
 O módulo `modulo7_testes/` entra com as próximas aulas.
