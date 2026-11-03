@@ -73,6 +73,13 @@ void somarMascarado(List<Integer> numeros) {
 void main() {
     System.out.println("1) catch vazio: lerSilencioso(\"12x\") = " + lerSilencioso("12x"));
     System.out.println("2) ehNumeroRuim(\"12x\") = " + ehNumeroRuim("12x") + "; ehNumero(\"12x\") = " + ehNumero("12x"));
+    // A validação manual repete a regra do parseInt e pode divergir dela:
+    System.out.println("2') ehNumero(\"99999999999\") = " + ehNumero("99999999999"));
+    try {
+        Integer.parseInt("99999999999");
+    } catch (NumberFormatException e) {
+        System.out.println("    mas parseInt recusa: " + e.getMessage());
+    }
     try {
         traducaoSemCausa("abc");
     } catch (IllegalStateException e) {
