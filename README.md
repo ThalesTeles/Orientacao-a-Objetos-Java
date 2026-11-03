@@ -132,7 +132,7 @@ Também há o `pom-junit.xml`, **opcional**, só para demonstrar o Maven sem tra
 
 ### Módulo 8: o projeto de referência (Guia 20)
 
-`src/modulo8_projeto/` traz um sistema completo de **biblioteca** (terminal, persistência em `.txt`), usado como exemplo de como estruturar o projeto da Mostra. Ele **não** é um dos três modelos que a aluna pode escolher (Banco, Estoque e Herbário): serve de referência de organização, de diagrama, de testes e de roteiro de demonstração.
+`src/modulo8_projeto/` traz um sistema completo de **biblioteca** (terminal, persistência em `.txt`), usado como exemplo de como estruturar o projeto final. Ele **não** é um dos três modelos que a aluna pode escolher (Banco, Estoque e Caixa): serve de referência de organização, de diagrama, de testes e de roteiro de demonstração.
 
 ```
 modulo8_projeto/

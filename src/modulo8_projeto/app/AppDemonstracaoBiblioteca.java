@@ -17,7 +17,7 @@ import modulo8_projeto.biblioteca.persistencia.RepositorioDaBiblioteca;
 // Guia 20, etapa 7: o roteiro da demonstração, reproduzível. Relógio fixo e entrada roteirizada: a saída é sempre a mesma.
 // O menu roda com eco: cada linha "digitada" aparece na tela, porque a entrada vem de um texto, não do teclado.
 void main() throws IOException, ArquivoInvalidoException {
-    RepositorioDaBiblioteca repositorio = new RepositorioDaBiblioteca(Files.createTempDirectory("mostra"));
+    RepositorioDaBiblioteca repositorio = new RepositorioDaBiblioteca(Files.createTempDirectory("demonstracao"));
 
     // Dados de demonstração: preparados antes, para o público ver o sistema já com vida.
     Biblioteca preparada = new Biblioteca();
@@ -26,7 +26,7 @@ void main() throws IOException, ArquivoInvalidoException {
     preparada.adicionar(new Revista(3, "Ciência Hoje", 2024, 412));
     preparada.adicionar(new Dvd(4, "Planeta Terra", 2006, 550));
     preparada.adicionar(new Leitor(100, "Márcia Ramos"));
-    preparada.adicionar(new Leitor(101, "Visitante da Mostra"));
+    preparada.adicionar(new Leitor(101, "Visitante"));
     repositorio.salvar(preparada);
 
     Clock dia1 = Clock.fixed(Instant.parse("2026-12-16T12:00:00Z"), ZoneId.of("UTC"));
