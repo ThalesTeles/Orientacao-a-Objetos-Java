@@ -72,8 +72,10 @@ src/
 └── modulo6_dados_excecoes_io/
     ├── colecoes/
     │   ├── estoque/          Produto (equals/hashCode por código), Estoque (lista encapsulada), EstoqueVazando (Guia 15)
-    │   └── exercicios/       ListaDeInteiros: array que cresce, em miniatura (Guia 15)
-    └── app/                  AppLimiteArray, AppCapacidade, AppArrayList, AppGenericos, AppWrappers, AppInterfaceList, AppPolimorfismoLista, AppRemocao, AppOrdenacaoLista, AppBancoEmLista, AppResolvidos15, AppFixacao15, AppExtras15, AppEncapsulamentoLista (Guia 15); erros/ fora da compilação
+    │   ├── banco/            Banco (Map<número, conta>), BancoEmLista (busca linear para comparar) (Guia 16)
+    │   ├── hash/             ProdutoSemHash, ProdutoMutavel, ChaveContada, TabelaHashDidatica: equals/hashCode e tabela de hash (Guia 16)
+    │   └── exercicios/       ListaDeInteiros (Guia 15); ChaveColidente, PontoHashParcial, PontoHashViolado (Guia 16)
+    └── app/                  AppLimiteArray, AppCapacidade, AppArrayList, AppGenericos, AppWrappers, AppInterfaceList, AppPolimorfismoLista, AppRemocao, AppOrdenacaoLista, AppBancoEmLista, AppResolvidos15, AppFixacao15, AppExtras15, AppEncapsulamentoLista (Guia 15); AppBuscaLinear, AppMapa, AppPercurso, AppConjuntos, AppHash, AppOrdem, AppBancoEmMapa, AppResolvidos16, AppFixacao16, AppExtras16 (Guia 16); erros/ fora da compilação
 ```
 
 O módulo `modulo7_testes/` entra com as próximas aulas.

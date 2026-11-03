@@ -49,9 +49,9 @@ Código: `src/modulo5_abstracao/`
 * Interfaces: Definição de contratos de comportamento (transição do *duck typing* do Python para a rigidez do Java): `interface` e `implements`, interface como tipo, constantes de interface, implementação de várias interfaces e a diferença entre interface e herança (`Tributavel` implementada por `ContaCorrente` e por `SeguroDeVida`).
 * Classe abstrata × interface: critério de escolha (relação "é-um" com estado compartilhado × capacidade "pode-fazer"), métodos `default` e uma interface do próprio JDK (`Comparable<ContaBancaria>`).
 
-#### Módulo 6: Ecossistema de Dados, Segurança e Persistência (Em andamento — Aula 28 no Guia 15; Aulas 29, 31–34 pendentes)
+#### Módulo 6: Ecossistema de Dados, Segurança e Persistência (Em andamento — Aulas 28 e 29 nos Guias 15 e 16; Aulas 31–34 pendentes)
 
-Código: `src/modulo6_dados_excecoes_io/` (`colecoes/estoque/`, `colecoes/exercicios/` e `app/`; o Guia 15 cobre a Aula 28: limite dos arrays, `List`/`ArrayList`, genéricos no nível de uso, wrappers, declarar pela interface, `for-each`, remoção dentro de laço e `Collections.sort` com `Comparable`)
+Código: `src/modulo6_dados_excecoes_io/` (`colecoes/estoque/`, `colecoes/banco/`, `colecoes/hash/`, `colecoes/exercicios/` e `app/`; o Guia 16 cobre a Aula 29: `Map` (`HashMap`, `LinkedHashMap`, `TreeMap`), `Set` (`HashSet`, `TreeSet`), `equals`/`hashCode` e tabela de hash, percurso, ordem, comparação com estruturas de busca e escolha da coleção (associação qualificada em UML); o Guia 15 cobre a Aula 28: limite dos arrays, `List`/`ArrayList`, genéricos no nível de uso, wrappers, declarar pela interface, `for-each`, remoção dentro de laço e `Collections.sort` com `Comparable`)
 
 * Java Collections Framework: Substituição de Arrays nativos por estruturas dinâmicas como `List`, `Set` e `Map`.
 * Tratamento de Exceções: Hierarquia de erros, blocos `try/catch/finally` e propagação com `throws`.
