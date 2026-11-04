@@ -2,7 +2,7 @@
 
 Este repositório armazena os códigos-fonte, exemplos práticos e exercícios desenvolvidos durante os encontros da disciplina TC44E na escola de programação PROFiA.
 
-Embora o curso esteja registrado institucionalmente como "Estrutura de Dados", o currículo foi integralmente adaptado para focar na transição de paradigma e no aprofundamento em Programação Orientada a Objetos (POO) utilizando a linguagem Java. As aulas possuem duração de 1h30 e ocorrem semanalmente às quartas-feiras; as reposições têm 1h.
+Embora o curso esteja registrado institucionalmente como "Estrutura de Dados", o currículo foi integralmente adaptado para focar na transição de paradigma e no aprofundamento em Programação Orientada a Objetos (POO) utilizando a linguagem Java. As aulas possuem duração de 1h30 e ocorrem semanalmente às quartas-feiras; as reposições têm 1h e acontecem às segundas.
 
 ## Documentação do Curso
 
@@ -126,9 +126,9 @@ Também há o `pom-junit.xml`, **opcional**, só para demonstrar o Maven sem tra
 | 3. Relacionamentos e Modularidade | `modulo3_relacionamentos/` | 8, 9, 13, 14 |
 | 4. Herança e Polimorfismo | `modulo4_heranca_polimorfismo/` | 16, 18–22 |
 | 5. Contratos e Abstração | `modulo5_abstracao/` | 22–23, 25–26 |
-| 6. Dados, Exceções e Persistência | `modulo6_dados_excecoes_io/` | 28–29, 31–34 |
-| 7. Engenharia e Qualidade | `modulo7_testes/` | 26, 30, 35 |
-| 8. Projeto Prático Aplicado | `modulo8_projeto/` | 27, 30, 36, 37 |
+| 6. Dados, Exceções e Persistência | `modulo6_dados_excecoes_io/` | 27, 29–32, 35 |
+| 7. Engenharia e Qualidade | `modulo7_testes/` | 26, 30, 33, 37 |
+| 8. Projeto Prático Aplicado | `modulo8_projeto/` | 28, 30, 34, 36, 37 |
 
 ### Módulo 8: o projeto de referência (Guia 20)
 
