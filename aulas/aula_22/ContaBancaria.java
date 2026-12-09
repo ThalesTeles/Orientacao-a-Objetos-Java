@@ -1,4 +1,4 @@
-package modulo4_heranca_polimorfismo.estatico;
+package aula_22;
 import java.util.Scanner;
 
 @SuppressWarnings("resource")

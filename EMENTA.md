@@ -12,7 +12,7 @@ Código: `src/modulo1_fundamentos/`
 
 #### Módulo 2: Modelagem de Estado e Encapsulamento (Concluído — Aulas 5, 7, 8, 9, 11, 13)
 
-Código: `src/modulo2_encapsulamento/` (`classes_e_objetos/`, `pilares/`, `construtores/`, `encapsulamento/`, `personagem/`, `exercicios/`, `app/`)
+Código: `src/modulo2_encapsulamento/` (`classes_e_objetos/`, `pilares/`, `construtores/`, `encapsulamento/`, `exercicios/`, `app/`)
 
 * Os quatro pilares (abstração, encapsulamento, herança e polimorfismo) apresentados como mapa do curso (Guia 4).
 * Classes (como moldes estruturais) e Objetos (como instâncias alocadas).
@@ -74,7 +74,7 @@ Código: `src/modulo7_testes/` (`conta/`, `colecoes/`, `persistencia/`, `ciclo/`
 
 Código: `src/modulo8_projeto/` (`biblioteca/` com `dominio/`, `persistencia/` e `menu/`; `testes/`, `revisao/`, `exercicios/`, `app/`: o Guia 20 cobre as Aulas 28, 30, 34 e 36 com um projeto de referência, a Biblioteca, que mostra o caminho do escopo e dos requisitos ao diagrama de classes, à estrutura em pacotes, à integração, ao *code review* e ao roteiro da demonstração)
 
-O cronograma com as datas está em [Cronograma de Aulas](CRONOGRAMA-AULAS.md) e o conteúdo de cada encontro, em [Plano de Aula](PLANO-DE-AULA.md).
+O cronograma com as datas está em [Cronograma de Aulas](CRONOGRAMA-AULAS.md).
 
 ### Referências
 

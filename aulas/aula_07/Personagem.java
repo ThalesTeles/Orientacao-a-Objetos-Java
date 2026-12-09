@@ -1,4 +1,4 @@
-package modulo2_encapsulamento.personagem;
+package aula_07;
 
 public class Personagem {
     String nome;

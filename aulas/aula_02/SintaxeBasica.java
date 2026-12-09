@@ -1,4 +1,4 @@
-package modulo1_fundamentos.sintaxe;
+package aula_02;
 
 import java.util.Scanner;
 

@@ -1,4 +1,4 @@
-package modulo1_fundamentos.arrays_e_metodos;
+package aula_03;
 
 import java.util.Scanner;
 

@@ -1,6 +1,6 @@
 # Módulo 1: fundamentos
 
-Código dos Guias 1 a 3 (`cursos/orientacao-a-objetos-java/aulas/guia-0N_*`), organizado por conteúdo, como o módulo 5.
+Código dos Guias 1 a 3, organizado por conteúdo.
 Não há classes: cada arquivo é um programa com `void main()` (arquivo-fonte compacto, JDK 25 ou superior).
 Execute com `java <Arquivo>.java` ou compile com `javac`.
 
@@ -21,5 +21,5 @@ Execute com `java <Arquivo>.java` ou compile com `javac`.
 | `app/` | programas principais: `Ficha` (guia 1), `Boletim` (guia 2) e `Lista` (guia 3) | 1 a 3 |
 | `erros/` | exemplos que **não compilam de propósito** (o guia mostra a mensagem do compilador) | 1 a 3 |
 
-A pasta `erros/` fica de fora da compilação do projeto. As pastas `sintaxe/` e `arrays_e_metodos/` guardam o código
-escrito ao vivo nas primeiras aulas, com classe.
+A pasta `erros/` fica de fora da compilação do projeto. O código escrito ao vivo nas primeiras aulas
+(`SintaxeBasica` e `EscopoArraysMetodos`) está em `aulas/aula_02/` e `aulas/aula_03/`.

@@ -1,4 +1,4 @@
-package modulo5_abstracao.aula_27.comparacoes.estudante;
+package aula_27.comparacoes.estudante;
 
 import java.util.ArrayList;
 import java.util.Arrays;
