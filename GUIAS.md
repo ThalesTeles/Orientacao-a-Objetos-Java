@@ -122,7 +122,7 @@ No VS Code, `Ctrl+P` e o nome da classe abrem o arquivo; quando o mesmo nome exi
 - [`CustoDaConcatenacao`](src/modulo1_fundamentos/strings/CustoDaConcatenacao.java) em `modulo1_fundamentos/strings/`
 - [`Imutabilidade`](src/modulo1_fundamentos/strings/Imutabilidade.java) em `modulo1_fundamentos/strings/`
 - [`MetodosDeString`](src/modulo1_fundamentos/strings/MetodosDeString.java) em `modulo1_fundamentos/strings/`
-- [`StringBuilder`](src/modulo1_fundamentos/strings/StringBuilder.java) em `modulo1_fundamentos/strings/`
+- [`UsoDoStringBuilder`](src/modulo1_fundamentos/strings/UsoDoStringBuilder.java) em `modulo1_fundamentos/strings/`
 
 **Exercícios (resolvidos, fixação e extras)**
 
