@@ -74,8 +74,6 @@ Código: `src/modulo7_testes/` (`conta/`, `colecoes/`, `persistencia/`, `ciclo/`
 
 Código: `src/modulo8_projeto/` (`biblioteca/` com `dominio/`, `persistencia/` e `menu/`; `testes/`, `revisao/`, `exercicios/`, `app/`: o Guia 20 cobre as Aulas 28, 30, 34 e 36 com um projeto de referência, a Biblioteca, que mostra o caminho do escopo e dos requisitos ao diagrama de classes, à estrutura em pacotes, à integração, ao *code review* e ao roteiro da demonstração)
 
-O cronograma com as datas está em [Cronograma de Aulas](CRONOGRAMA-AULAS.md).
-
 ### Referências
 
 **Materiais e Notas de Aula:**

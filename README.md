@@ -4,22 +4,17 @@ Este repositório armazena os códigos-fonte, exemplos práticos e exercícios d
 
 Embora o curso esteja registrado institucionalmente como "Estrutura de Dados", o currículo foi integralmente adaptado para focar na transição de paradigma e no aprofundamento em Programação Orientada a Objetos (POO) utilizando a linguagem Java. As aulas possuem duração de 1h30 e ocorrem semanalmente às quartas-feiras; as reposições têm 1h e acontecem às segundas.
 
-## Documentação do Curso
+## Como usar este repositório
 
-Para acompanhamento do progresso, cronograma e diretrizes teóricas, consulte os documentos oficiais do repositório:
+O código está dividido em duas pastas:
 
-* **[Ementa](/EMENTA.md):** Contém a divisão em módulos, desde os fundamentos da JVM até a construção do projeto final.
-* **Registros de Aulas:** histórico de cada encontro, no portal da PROFiA.
-* **[Cronograma de Aulas](/CRONOGRAMA-AULAS.md):** Datas das próximas aulas, incluindo as reposições.
+* **`src/`: código dos guias de estudo.** Exemplos, programas, exercícios resolvidos e erros de propósito, organizados por módulo e por assunto.
+* **`aulas/`: código escrito ao vivo nas aulas**, uma pasta por encontro (`aulas/aula_25/`), do jeito que ficou no fim da aula. A pasta tem um [`README`](/aulas/README.md) com o assunto de cada aula.
 
-## Como achar o código
+Dois arquivos ajudam a se localizar:
 
-O repositório tem duas partes:
-
-* **`src/`: código dos guias.** Exemplos, programas, exercícios resolvidos e erros de propósito, como os guias mostram.
-* **`aulas/`: código que escrevemos ao vivo nas aulas**, uma pasta por aula (`aulas/aula_25/`), do jeito que ficou no fim do encontro. Veja o [`aulas/README.md`](/aulas/README.md).
-
-Para achar as classes de um guia, abra o **[GUIAS.md](/GUIAS.md)**: para cada guia, a lista de arquivos com link, separada em programas, classes, exercícios, testes e erros de propósito, com uma descrição curta de cada um.
+* **[Ementa](/EMENTA.md):** os módulos do curso, dos fundamentos da JVM ao projeto final, com as referências.
+* **[Guias](/GUIAS.md):** para cada guia de estudo, a lista das classes com link, separada em programas, classes, exercícios, testes e erros de propósito, com uma descrição curta de cada uma.
 
 ## Estrutura do Repositório
 
