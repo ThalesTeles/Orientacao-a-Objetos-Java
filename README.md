@@ -11,7 +11,15 @@ Para acompanhamento do progresso, cronograma e diretrizes teóricas, consulte os
 * **[Ementa](/EMENTA.md):** Contém a divisão em módulos, desde os fundamentos da JVM até a construção do projeto final.
 * **Registros de Aulas:** histórico de cada encontro, no portal da PROFiA.
 * **[Cronograma de Aulas](/CRONOGRAMA-AULAS.md):** Datas das próximas aulas, incluindo as reposições.
-* **[Plano de Aula](/PLANO-DE-AULA.md):** Tópico, itens da ementa e conteúdo de cada encontro do semestre.
+
+## Como achar o código
+
+O repositório tem duas partes:
+
+* **`src/`: código dos guias.** Exemplos, programas, exercícios resolvidos e erros de propósito, como os guias mostram.
+* **`aulas/`: código que escrevemos ao vivo nas aulas**, uma pasta por aula (`aulas/aula_25/`), do jeito que ficou no fim do encontro. Veja o [`aulas/README.md`](/aulas/README.md).
+
+Para achar as classes de um guia, abra o **[GUIAS.md](/GUIAS.md)**: para cada guia, a lista de arquivos com link, separada em programas, classes, exercícios, testes e erros de propósito, com uma descrição curta de cada um.
 
 ## Estrutura do Repositório
 
@@ -20,8 +28,6 @@ O projeto é um diretório Java não gerenciado (sem Maven/Gradle; o `pom-junit.
 ```
 src/
 ├── modulo1_fundamentos/
-│   ├── sintaxe/              SintaxeBasica: tipos, Scanner, if/switch, laços
-│   ├── arrays_e_metodos/     EscopoArraysMetodos: escopo, arrays, métodos, recursão
 │   ├── jvm/, tipos/, operadores/, decisao/, repeticao/, entrada_saida/   exemplos do Guia 1 (sem classes)
 │   ├── arrays/, metodos/                                                 exemplos do Guia 2
 │   ├── referencias/, strings/, empacotamento/                            exemplos do Guia 3
@@ -33,7 +39,6 @@ src/
 │   ├── pilares/              Planta (private), Arvore, Flor: mapa dos quatro pilares (Guia 4)
 │   ├── construtores/         Planta (4 construtores), Estufa, Lote, Muda: construtores, this(...), sobrecarga e inicialização (Guia 5)
 │   ├── encapsulamento/       Planta (get/set, validação, this), Temperatura*, PoliticasDeAltura, Sombreamento, Coordenada, Parcela (Guia 6)
-│   ├── personagem/           Personagem: construtor, this, private, getters/setters
 │   ├── exercicios/           Amostra, Ponto, Canteiro (Guia 4); Solucao, Intervalo, Semente, ClassesDoExercicio1 (Guia 5); Reservatorio, Termostato, Aquario, Vetor2D (Guia 6)
 │   └── app/                  AppPlanta, AppPilares e demais programas dos Guias 4 e 5 (erros/ fora da compilação)
 ├── modulo3_relacionamentos/
@@ -46,7 +51,7 @@ src/
 │   ├── composicao/           Experimento, Medicao, ExperimentoAberto, ExperimentoCopiavel: composição (Guia 8)
 │   └── aninhadas/            Experimento (classe interna), Cultivo (static), Bancada (classe auxiliar no arquivo) (Guia 8)
 └── modulo4_heranca_polimorfismo/
-    ├── heranca/              AppHeranca, AppPolimorfismo
+    ├── heranca/
     │   ├── conta/            ContaBancaria, ContaEspecial (extends, super, @Override)
     │   ├── seres/            Organismo, Planta, Cactacea, Animal: hierarquia, super(...) e this(...) (Guia 9)
     │   ├── construcao/       Organismo, Planta, Cactacea, Colecao com rastros: ordem de construção (Guia 9)
@@ -55,7 +60,7 @@ src/
     │   └── erros/            exemplos que não compilam de propósito (fora da compilação)
     ├── polimorfismo/         conta/ (ContaBancaria, ContaEspecial, ContaPoupanca, ContaDistraida), despacho/ (Organismo, Planta, Cactacea, Impressora, Chamadas, Cadeia), exercicios/, erros/ (Guia 10)
     ├── app/                  AppSobrescrita, AppOverrideSilencioso, AppSuperMetodo, AppContasPolimorficas, AppDespacho, AppConversoes, AppResolvidos10, AppFixacao10, AppExtras10 (Guia 10); AppHerancaContas, AppCampos, AppHierarquia, AppConstrucao, AppObject, AppResolvidos9, AppFixacao9, AppExtras9, AppAlternativas (Guia 9); AppContador, AppMetodosStatic, AppConstantes, AppFinais, AppInicializacaoEstatica, AppResolvidos11, AppFixacao11, AppExtras11 (Guia 11)
-    └── estatico/             ContaBancaria e AppStatic (código da aula 22: atributos, métodos e bloco static)
+    └── estatico/
         ├── contador/         ContaComContadorErrado, ContaNumerada: contador de instância × contador de classe (Guia 11)
         ├── metodos/          Temperatura, Termometro, Instrumento, Microscopio: método static, sem this, ocultação (Guia 11)
         ├── constantes/       Fisica, Versao, ClienteDaVersao, Faixas: static final, constante de compilação, final e objeto mutável (Guia 11)
@@ -68,7 +73,7 @@ src/
     ├── conta/                ContaBancaria (abstract, Comparable), ContaCorrente, ContaEspecial, Tributavel (interface); ContaTarifada (abstract), ContaTarifaFixa, ContaTarifaPercentual (Guia 12)
     ├── abstrata/             medicao/ (Medidor, Pluviometro, MedidorSeguro, Equipamento, Sensor: construtores em abstratas), silencio/ (sem abstract), exercicios/ (Guia 12)
     ├── seguro/               SeguroDeVida: implements Tributavel sem herdar de ContaBancaria
-    └── app/                  AppAbstrata, AppContaGenerica, AppContasTarifadas, AppEsquecimentoSilencioso, AppConstrucaoAbstrata, AppAnimais, AppResolvidos12, AppFixacao12, AppExtras12 (Guia 12); AppInterface (Guia 13); AppEscolha (Guia 14)
+    └── app/                  AppAbstrata, AppContaGenerica, AppContasTarifadas, AppEsquecimentoSilencioso, AppConstrucaoAbstrata, AppAnimais, AppResolvidos12, AppFixacao12, AppExtras12 (Guia 12); AppInterface (Guia 13); AppEscolha, AppLambda (Guia 14)
 └── modulo6_dados_excecoes_io/
     ├── colecoes/
     │   ├── estoque/          Produto (equals/hashCode por código), Estoque (lista encapsulada), EstoqueVazando (Guia 15)
@@ -77,7 +82,7 @@ src/
     │   └── exercicios/       ListaDeInteiros (Guia 15); ChaveColidente, PontoHashParcial, PontoHashViolado (Guia 16)
     ├── excecoes/
     │   ├── pilha/            Cadeia: três métodos encadeados para ler uma pilha de chamadas (Guia 17)
-    │   ├── conta/            BancoException (raiz verificada), SaldoInsuficienteException, ContaInexistenteException, ContaSegura, BancoSeguro (Guia 17)
+    │   ├── conta/            BancoException (raiz verificada), SaldoInsuficienteException, ContaInexistenteException, ContaSegura, BancoSeguro (List com busca por laço) (Guia 17)
     │   ├── recursos/         Recurso (AutoCloseable): try-with-resources e exceções suprimidas (Guia 17)
     │   └── exercicios/       LeituraForaDaFaixaException, SensorDeEstufa, Entrada, Matematica, LeitorRuim; almoxarifado/ (Guia 17)
     ├── persistencia/
@@ -98,6 +103,20 @@ src/
     ├── exercicios/           AlmoxarifadoTest, PrevisaoDeCicloTest, ContaSeguraComDefeitosTest e Corrigida (resolvidos); MatematicaTest, ArquivoDeProdutosTest, ContaSeguraDepositoTest, Vencimento*, TraducaoDoPytestTest (fixação); ExtrasTest
     ├── app/                  AppTesteManual (o "teste" de quem roda o main), AppMiniRunner
     └── erros/                testes que reprovam de propósito (fora da compilação): TestesQueFalham, TesteFragil, TesteQueNaoTestaNada, ClassificacaoDosResultados, ToleranciaDoDelta, TributosDeSaldoNegativo
+```
+
+O código das aulas fica fora de `src/`, em `aulas/` (detalhes em [`aulas/README.md`](/aulas/README.md)):
+
+```
+aulas/
+├── aula_02/   SintaxeBasica: tipos, Scanner, if/switch, laços
+├── aula_03/   EscopoArraysMetodos: escopo, arrays, métodos, recursão
+├── aula_07/   Personagem: construtor, this, private, getters/setters
+├── aula_18/   AppHeranca, AppPolimorfismo (usam as contas do Guia 9)
+├── aula_22/   ContaBancaria, StaticClass e AppStatic: atributos, métodos e bloco static
+├── aula_25/   interfaces: Tributavel, Imprimivel, Gravador/Filmador, Celular; conta/ (ContaBancaria abstrata)
+├── aula_26/   Vazia/Gaveta/Cofre, Operadores, default duplicado, classe auxiliar, exercício 2 (Amostra/Solo)
+└── aula_27/   Comparable e Comparator: Estudante, PorMatricula, PorMedia
 ```
 
 ### Como compilar e rodar os testes (Módulo 7)
