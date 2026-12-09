@@ -4,7 +4,7 @@ import java.io.BufferedWriter;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
-import java.util.Collection;
+import java.util.List;
 import modulo5_abstracao.conta.ContaBancaria;
 
 /**
@@ -19,7 +19,7 @@ public class RepositorioIngenuo {
         this.arquivo = arquivo;
     }
 
-    public void salvar(Collection<? extends ContaBancaria> contas) throws IOException {
+    public void salvar(List<ContaBancaria> contas) throws IOException {
         try (BufferedWriter escritor = Files.newBufferedWriter(arquivo)) {
             for (ContaBancaria conta : contas) {
                 escritor.write(FormatoDeConta.paraLinha(conta));

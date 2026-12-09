@@ -1,24 +1,28 @@
 package modulo6_dados_excecoes_io.excecoes.conta;
 
-import java.util.HashMap;
-import java.util.Map;
+import java.util.ArrayList;
+import java.util.List;
 
-/** Banco do Guia 16 (Map<número, conta>), agora com exceções no lugar de null e de boolean. */
+/**
+ * Banco que guarda as contas em uma List (Guia 15) e usa exceções no lugar de null e de boolean.
+ * A busca por número percorre a lista; se nenhuma conta tiver o número, lança a exceção do domínio.
+ */
 public class BancoSeguro {
 
-    private final Map<Integer, ContaSegura> contas = new HashMap<>();
+    private final List<ContaSegura> contas = new ArrayList<>();
 
     public void abrir(ContaSegura conta) {
-        contas.put(conta.getNumero(), conta);
+        contas.add(conta);
     }
 
     /** @throws ContaInexistenteException se não houver conta com o número (no lugar de devolver null) */
     public ContaSegura buscar(int numero) throws ContaInexistenteException {
-        ContaSegura conta = contas.get(numero);
-        if (conta == null) {
-            throw new ContaInexistenteException(numero);
+        for (ContaSegura conta : contas) {
+            if (conta.getNumero() == numero) {
+                return conta;
+            }
         }
-        return conta;
+        throw new ContaInexistenteException(numero);
     }
 
     /**

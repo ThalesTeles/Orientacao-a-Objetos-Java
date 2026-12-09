@@ -9,7 +9,6 @@ import java.nio.file.NoSuchFileException;
 import java.nio.file.Path;
 import java.nio.file.StandardCopyOption;
 import java.util.ArrayList;
-import java.util.Collection;
 import java.util.List;
 import modulo5_abstracao.conta.ContaBancaria;
 
@@ -60,7 +59,7 @@ public class RepositorioDeContas {
      * @throws IllegalArgumentException se alguma conta não puder ser escrita no formato
      * @throws IOException              se a escrita falhar
      */
-    public void salvar(Collection<? extends ContaBancaria> contas) throws IOException {
+    public void salvar(List<ContaBancaria> contas) throws IOException {
         List<String> linhas = new ArrayList<>();
         for (ContaBancaria conta : contas) {
             linhas.add(FormatoDeConta.paraLinha(conta));
