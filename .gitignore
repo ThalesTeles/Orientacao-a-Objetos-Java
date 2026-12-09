@@ -1,13 +1,14 @@
 *.class
 .idea
 *.iml
-*.pdf*roteiro*.md
-*ROTEIRO*.md
-*.xml
+*.pdf
 *roteiro*.md
 *ROTEIRO*.md
 *.xml
 EXERCICIOS_AULA_*.md
+__pycache__/
+.claude/
+PLANO-DE-AULA.md
 
 # Arquivos gerados pelos programas do Guia 18
 dados/
